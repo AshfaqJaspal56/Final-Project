@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Student Dashboard</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar navbar-dark bg-primary">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1">Student Dashboard</span>
+            </div>
+        </nav>
+
+        <!-- Main Container -->
+        <div class="container mt-4">
+            <!-- Profile Summary -->
+            <h4 class="mb-3">My Profile</h4>
+            <div class="card mb-4">
+                <div class="card-body row">
+                    <div class="col-md-6">
+                        <p id="name"></p>
+                        <p id="email"></p>
+                    </div>
+                    <div class="col-md-6">
+                        <p id="studentId"></p>
+                        <p id="campus"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="d-flex justify-content-end gap-3 mb-4">
+                <button class="btn btn-outline-success">Add Course</button>
+                <button class="btn btn-outline-secondary">Download ID Card</button>
+            </div>
+
+            <!-- Course Count -->
+            <div class="card text-center border-info">
+                <div class="card-body">
+                    <h5 class="card-title">Total Enrolled Courses</h5>
+                    <p id="courses-enrolled" class="display-6 fw-bold text-info"></p>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-center gap-3 my-4">
+                <a href="studentDetails.html" class="btn btn-outline-primary">Get details</a>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script type="module" src="/javaScript/studentDashboard.js"></script>
+    </body>
+</html>

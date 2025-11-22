@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Saylani Final Project</title>
+        <!-- Bootstrap CSS CDN -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card p-4 bg-white">
+                        <h3 class="text-center mb-4">Welcome to Student Portal</h3>
+                        <form id="login-form">
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" name="email" required />
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="password" name="password" required />
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Login</button>
+                        </form>
+
+                        <!-- Register Link -->
+                        <div class="text-center mt-3">
+                            <span class="text-muted">Don't have an account?</span>
+                            <a href="/registerUser.html" class="text-decoration-none fw-semibold">Register</a>
+                        </div>
+
+                        <a href="/student-dashboard.html">student dashboard</a>
+                        <a href="/html/studentDetails.html">students details</a>
+                        <a href="/html/admin-dashboard.html">admin dashboard</a>
+                        <a href="/html/campuses.html">campuses details</a>
+                        <a href="/manager-dashboard.html">manager dashboard</a>
+                        <a href="/html/students-list.html">students list</a>
+                        <a href="/html/courses.html">courses details</a>
+                        <a href="/html/settings.html">setting details</a>
+                        <a href="/html/reports.html">reports details</a>
+                        <a href="/html/createUser.html">create user</a>
+                        <a href="./registerUser.html">register user</a>
+
+                        <div id="msg" class="mt-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap JS Bundle CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Login Script -->
+        <script type="module" src="javaScript/logIn.js"></script>
+    </body>
+</html>

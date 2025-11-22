@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Create User</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    </head>
+    <body class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Create User</h2>
+
+            <!-- Role Selection Buttons -->
+            <div class="d-flex justify-content-center gap-4 mb-5">
+                <button class="btn btn-outline-primary" onclick="showForm('student')">Create Student</button>
+                <button class="btn btn-outline-success" onclick="showForm('manager')">Create Manager</button>
+            </div>
+
+            <!-- Student Form -->
+            <form id="studentForm" class="card p-4 shadow d-none">
+                <!-- Basic Info -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="text" id="name" class="form-control" placeholder="Full Name" required />
+                    </div>
+                    <div class="col-md-6">
+                        <input type="email" id="email" class="form-control" placeholder="Email" required />
+                    </div>
+                </div>
+
+                <!-- Student-Specific Fields -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="text" id="studentId" class="form-control" placeholder="Student ID (e.g. STU2025-001)" />
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" id="fatherName" class="form-control" placeholder="Father's Name" />
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="date" id="dob" class="form-control" placeholder="Date of Birth" />
+                    </div>
+                    <div class="col-md-6">
+                        <select id="gender" class="form-select">
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="text" id="phone" class="form-control" placeholder="Phone Number" />
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" id="batch" class="form-control" placeholder="Batch (e.g. 2025)" />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <textarea id="address" class="form-control" rows="2" placeholder="Address"></textarea>
+                </div>
+
+                <!-- Campus & Photo -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <select id="campusId" class="form-select">
+                            <option value="">Select Campus</option>
+                            <option value="C_001">C_001 (Lahore)</option>
+                            <option value="C_002">C_002 (Karachi)</option>
+                            <option value="C_003">C_003 (Islamabad)</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="courses" class="form-label">Select Courses</label>
+                        <select id="courses" class="form-select" multiple>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Database Systems">Database Systems</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="Cybersecurity">Cybersecurity</option>
+                            <option value="Data Science">Data Science</option>
+                        </select>
+                        <small class="text-muted">Hold Ctrl (Windows) or Cmd (Mac) to select multiple courses</small>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <select id="status" class="form-select">
+                        <option value="">Status</option>
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Create Student</button>
+            </form>
+
+            <!-- Manager Form -->
+            <form id="managerForm" class="card p-4 shadow d-none">
+                <h5 class="mb-3">Manager Information</h5>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input id="manager-name" type="text" class="form-control" placeholder="Full Name" required />
+                    </div>
+                    <div class="col-md-6">
+                        <input id="manager-email" type="email" class="form-control" placeholder="Email" required />
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input id="manager-password" type="password" class="form-control" placeholder="Password" required />
+                    </div>
+                    <div class="col-md-6">
+                        <select id="manager-campusId" class="form-select">
+                            <option value="">Select Campus</option>
+                            <option value="C_001">C_001(Lahore)</option>
+                            <option value="C_002">C_002(Karachi)</option>
+                            <option value="C_003">C_003(Islamabad)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">Create Manager</button>
+            </form>
+
+            <div id="msg" class="mt-3"></div>
+        </div>
+
+        <script>
+            function showForm(role) {
+                document.getElementById('studentForm').classList.add('d-none');
+                document.getElementById('managerForm').classList.add('d-none');
+                if (role === 'student') {
+                    document.getElementById('studentForm').classList.remove('d-none');
+                } else if (role === 'manager') {
+                    document.getElementById('managerForm').classList.remove('d-none');
+                }
+            }
+        </script>
+
+        <script type="module" src="../javaScript/createUser.js"></script>
+    </body>
+</html>
